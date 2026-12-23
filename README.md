@@ -6,6 +6,7 @@
 [![Documentation](https://img.shields.io/badge/Docs-konectar.dev%2Fdocs-0f172a)](https://konectar.dev/docs)
 [![MCP Protocol](https://img.shields.io/badge/MCP-2025--03--26-0ea5e9)](https://modelcontextprotocol.io)
 [![Transport](https://img.shields.io/badge/Transport-Streamable%20HTTP%20%7C%20Stdio-16a34a)](https://konectar.dev/wordpress-mcp-server)
+[![jarshvader99/konectar-mcp MCP server](https://glama.ai/mcp/servers/jarshvader99/konectar-mcp/badges/score.svg)](https://glama.ai/mcp/servers/jarshvader99/konectar-mcp)
 [![License: MIT](https://img.shields.io/badge/License-MIT-64748b)](./LICENSE)
 
 ---
@@ -21,6 +22,17 @@ POST https://your-site.com/wp-json/konectar/v1/mcp
 This repository ships an **MIT-licensed open-source Node.js/TypeScript stdio MCP bridge** (`src/index.ts`, `src/client.ts`, `Dockerfile`) so stdio-only clients (like **Claude Desktop** or containerized MCP runners such as **Glama**) can connect cleanly to any WordPress site running Konectar — forwarding all 5 tools and native base64 screenshot image blocks straight to your site's `/wp-json/konectar/v1/mcp` endpoint.
 
 > **Architecture note:** The stdio bridge in this repository is 100% open source (MIT). The companion WordPress plugin's Free edition is available at [konectar.dev/download/konectar.zip](https://konectar.dev/download/konectar.zip); the built-in WordPress MCP endpoint and template/ACF/Gutenberg context mappers require **Konectar Pro** or **Konectar Agency** (WordPress 6.2+, PHP 8.1+).
+
+---
+
+## Try It on Glama
+
+[![jarshvader99/konectar-mcp MCP server](https://glama.ai/mcp/servers/jarshvader99/konectar-mcp/badges/score.svg)](https://glama.ai/mcp/servers/jarshvader99/konectar-mcp)
+
+Visit the [Konectar MCP server listing on Glama](https://glama.ai/mcp/servers/jarshvader99/konectar-mcp) to:
+
+- Browse all 5 tools (`list_pins`, `get_pin`, `reply_pin`, `resolve_pin`, `get_site_context`) and check the server's quality score
+- Test the server online before installing using [MCP Inspector](https://glama.ai/mcp/inspector)
 
 ---
 
