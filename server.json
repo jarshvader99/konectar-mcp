@@ -3,7 +3,7 @@
   "name": "io.github.jarshvader99/konectar-mcp",
   "title": "Konectar",
   "description": "WordPress visual QA pins, screenshots, DOM/ACF/Gutenberg context, and console logs for AI agents.",
-  "websiteUrl": "https://konectar.dev",
+  "websiteUrl": "https://konectar.dev/wordpress-mcp-server",
   "icons": [
     {
       "src": "https://konectar.dev/apple-touch-icon.png",
@@ -14,7 +14,7 @@
     "url": "https://github.com/jarshvader99/konectar-mcp",
     "source": "github"
   },
-  "version": "1.0.0",
+  "version": "1.0.1",
   "remotes": [
     {
       "type": "streamable-http",

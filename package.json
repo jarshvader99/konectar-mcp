@@ -1,0 +1,50 @@
+{
+  "name": "konectar-mcp",
+  "version": "1.0.1",
+  "description": "Stdio MCP bridge for the Konectar WordPress visual QA plugin (/wp-json/konectar/v1/mcp).",
+  "type": "module",
+  "license": "MIT",
+  "main": "./dist/index.js",
+  "bin": {
+    "konectar-mcp": "./dist/index.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "test": "node test/smoke.mjs"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/jarshvader99/konectar-mcp.git"
+  },
+  "homepage": "https://konectar.dev/wordpress-mcp-server",
+  "bugs": {
+    "url": "https://github.com/jarshvader99/konectar-mcp/issues"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "wordpress",
+    "visual-qa",
+    "konectar",
+    "claude",
+    "cursor"
+  ],
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.24.0",
+    "zod": "^3.25.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.7.0"
+  }
+}
