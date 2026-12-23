@@ -1,0 +1,38 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.jarshvader99/konectar-mcp",
+  "title": "Konectar",
+  "description": "WordPress visual QA pins, screenshots, DOM/ACF/Gutenberg context, and console logs for AI agents.",
+  "websiteUrl": "https://konectar.dev",
+  "icons": [
+    {
+      "src": "https://konectar.dev/apple-touch-icon.png",
+      "mimeType": "image/png"
+    }
+  ],
+  "repository": {
+    "url": "https://github.com/jarshvader99/konectar-mcp",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://{site_domain}/wp-json/konectar/v1/mcp",
+      "variables": {
+        "site_domain": {
+          "description": "Your WordPress site domain where Konectar is installed (e.g., staging.example.com)",
+          "isRequired": true
+        }
+      },
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Konectar MCP bearer token in the format 'Bearer knc_mcp_YOUR_TOKEN' (from WordPress Admin -> Konectar -> MCP Setup)",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
